@@ -1,12 +1,12 @@
-# Privacy Policy - Bilingua Reader
+# Privacy Policy - Multilingual Reader
 
-_Last updated: 2026-11-26. Covers Bilingua Reader for Android (package `com.lingua.reader`), version 5.12._
+_Last updated: 2026-12-23. Covers Multilingual Reader for Android (package `com.lingua.reader`), version 5.12 and later. The app was called Bilingua Reader before version 5.17._
 
-Bilingua Reader is published by **Kalmarium**. Contact: kalmariumservices@gmail.com
+Multilingual Reader is published by **Kalmarium**. Contact: kalmariumservices@gmail.com
 
 ## The short version
 
-- There is no Bilingua Reader account and no server run by the developer. The developer does not receive your books, the text you read, your words, notes, reading statistics, API keys or sync data.
+- There is no Multilingual Reader account and no server run by the developer. The developer does not receive your books, the text you read, your words, notes, reading statistics, API keys or sync data.
 - By default, translation runs on your device and your reading text is not sent anywhere.
 - Text leaves your device only when you use a feature that needs an online service. Each one is listed below, with what it receives. In those cases the text goes straight from your device to that service.
 - No advertising. No analytics or tracking software of our own. Google libraries inside the app (ML Kit, Play services and Play Billing) send Google their own technical diagnostics; see "Advertising, analytics and diagnostics".
@@ -50,7 +50,7 @@ If the app crashes, the error is shown on screen for you to copy. It is not sent
 
 When you enter an API key, the app may also ask that provider for its list of models, which sends the key.
 
-The "Translate in Bilingua Reader" pop-up (text you select or share from another app) uses the same provider. With an online provider it waits for you to tap before sending anything.
+The "Translate in Multilingual Reader" pop-up (text you select or share from another app) uses the same provider. With an online provider it waits for you to tap before sending anything.
 
 ## Word help, grammar and other AI features
 
@@ -91,7 +91,7 @@ Connections to the hosted services named in this policy use HTTPS. Plain HTTP is
 
 If you sign in with Google, the app asks for:
 
-- `drive.appdata` - a private app folder in **your own** Google Drive that only Bilingua Reader can access and that does not show in your Drive file list;
+- `drive.appdata` - a private app folder in **your own** Google Drive that only Multilingual Reader can access and that does not show in your Drive file list;
 - your Google account email address, used only on the device to show which account is connected.
 
 Stored in that folder, according to the categories you leave on in Settings: library details and reading positions, the book files themselves and their covers, saved words, notes, cached translations, reading statistics, and settings (without API keys or passwords).
@@ -108,7 +108,7 @@ To keep the trial from restarting after a reinstall, the trial start date is sto
 
 ## Advertising, analytics and diagnostics
 
-Bilingua Reader contains no advertising and no advertising ID use. We run no analytics or tracking software of our own and no crash-reporting service, and the developer receives no usage data. The Google libraries named below send Google their own diagnostics (technical data and a per-installation identifier, for app functionality and analytics), as declared in the Play Data safety section.
+Multilingual Reader contains no advertising and no advertising ID use. We run no analytics or tracking software of our own and no crash-reporting service, and the developer receives no usage data. The Google libraries named below send Google their own diagnostics (technical data and a per-installation identifier, for app functionality and analytics), as declared in the Play Data safety section.
 
 Some third-party libraries inside the app can send their own technical diagnostics to their makers:
 
@@ -116,7 +116,7 @@ Some third-party libraries inside the app can send their own technical diagnosti
 
 ## AI transparency (EU AI Act)
 
-Bilingua Reader is a translation and language-learning aid. Under the EU AI Act (Regulation (EU) 2024/1689) this is a minimal or limited-risk use. It is not used for biometric identification or categorisation, emotion recognition, employment, credit, law enforcement, or any automated decision with a legal or similarly significant effect on a person, and it does no profiling of its users.
+Multilingual Reader is a translation and language-learning aid. Under the EU AI Act (Regulation (EU) 2024/1689) this is a minimal or limited-risk use. It is not used for biometric identification or categorisation, emotion recognition, employment, credit, law enforcement, or any automated decision with a legal or similarly significant effect on a person, and it does no profiling of its users.
 
 Where AI is used:
 
@@ -133,7 +133,7 @@ How it is labelled in the app:
 - In the reader, translations written by a language model show "AI-generated translation" in the top bar and on the page.
 - AI word explanations, AI grammar breakdowns, the page chat and "Check my sentence" results show "AI-generated".
 - A LanguageTool grammar result is marked as coming from the web checker instead.
-- The "Translate in Bilingua Reader" pop-up and the fallback word translation show the label too. It is not repeated on translations you save or export (saved words, notes, Anki cards).
+- The "Translate in Multilingual Reader" pop-up and the fallback word translation show the label too. It is not repeated on translations you save or export (saved words, notes, Anki cards).
 - Next to AI answers in the page chat, word explanations and grammar breakdowns there is a "Report this answer" button. It opens a drafted email in your own mail app; you see what it contains and send it yourself.
 
 AI output can be wrong. Machine translation is best effort and not a substitute for a human translation.
@@ -147,7 +147,7 @@ The services above are operated by companies in various countries, including the
 ## Deleting your data
 
 - **On the device:** delete individual books, words and notes in the app, or uninstall the app (or clear its storage in Android settings) to remove everything.
-- **Google Drive:** in Google Drive on the web, open Settings - Manage apps - Bilingua Reader - "Delete hidden app data". Delete the notes documents like any other Drive file. Remove the app's access at https://myaccount.google.com/permissions.
+- **Google Drive:** in Google Drive on the web, open Settings - Manage apps - Multilingual Reader - "Delete hidden app data". Delete the notes documents like any other Drive file. Remove the app's access at https://myaccount.google.com/permissions.
 - **Other services** (translation and AI providers, Hardcover, KOReader sync, your own servers): delete data and API keys through that service.
 - **Trial and purchase records** are held by Google Play under your Google account.
 
@@ -157,7 +157,7 @@ Under the GDPR and similar laws you have rights of access, correction, deletion,
 
 ## Children
 
-Bilingua Reader is not directed at children and the developer does not knowingly collect data from anyone, of any age.
+Multilingual Reader is not directed at children and the developer does not knowingly collect data from anyone, of any age.
 
 ## Website visits
 
@@ -169,7 +169,7 @@ This policy describes version 5.12. Until 5.12 reaches your phone, versions 5.11
 
 - looking up missing covers online was on by default;
 - the offline translation library bundled a Microsoft diagnostic component, which may send technical data about the device and the library's performance to Microsoft (https://privacy.microsoft.com/privacystatement), never the text you read;
-- the "Translate in Bilingua Reader" pop-up did not carry the AI-generated label;
+- the "Translate in Multilingual Reader" pop-up did not carry the AI-generated label;
 - the Google account address appeared in full in the optional debug log;
 - there was no "Report this answer" button.
 
