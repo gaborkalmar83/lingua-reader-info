@@ -1,6 +1,6 @@
 # Privacy Policy - Multilingual Reader
 
-_Last updated: 2026-12-23. Covers Multilingual Reader for Android (package `com.lingua.reader`), version 5.12 and later. The app was called Bilingua Reader before version 5.17._
+_Last updated: 2027-01-01. Covers Multilingual Reader for Android (package `com.lingua.reader`), version 5.12 and later. The app was called Bilingua Reader before version 5.17._
 
 Multilingual Reader is published by **Kalmarium**. Contact: kalmariumservices@gmail.com
 
@@ -67,7 +67,9 @@ The "Translate in Multilingual Reader" pop-up (text you select or share from ano
 
 Links: Wikimedia https://foundation.wikimedia.org/wiki/Policy:Privacy_policy - DuckDuckGo https://duckduckgo.com/privacy - LanguageTool https://languagetool.org/legal/privacy - GitHub https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement - Hugging Face https://huggingface.co/privacy
 
-**Dictation and voice chat.** If you tap the microphone (notes, sentence check, page chat), the app asks for microphone permission and uses Android's speech recognition. It prefers on-device recognition. If that is not available for the language, your phone's default speech service (on most phones, Google's) processes the audio online. The app does not record, store or send audio itself.
+**Dictation and voice chat.** If you tap the microphone (notes, sentence check, page chat), the app asks for microphone permission and uses Android's speech recognition. It prefers on-device recognition. If that is not available for the language, your phone's default speech service (on most phones, Google's) processes the audio online. In this mode the app itself does not record, store or send audio; it receives the recognised text.
+
+**Offline speech packs (optional, from version 5.19).** In Settings - Voices you can download a speech pack for your language. The app then recognises your speech itself, on the phone: the sound is processed in memory, is not stored and is not sent to anyone. Downloading a pack fetches one or two files from Hugging Face, which receives a normal download request (your network address and basic device information) and nothing you said or wrote. You can delete a pack in the same place.
 
 **Read-aloud.** Text is spoken by the text-to-speech engine installed on your phone. If you pick a voice that needs a network connection, that engine's provider receives the text.
 
